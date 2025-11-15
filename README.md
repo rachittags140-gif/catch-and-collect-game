@@ -104,13 +104,15 @@ GET script.js net::ERR_FILE_NOT_FOUND
 ✔ Must be in the same folder
 ✔ HTML must include:
 
-<script src="script.js" defer></script>
+<script src="script.js" defer></script>\
 
-**Team Members**
-HTML - G.Rachitta
-CSS  - C.Madhu Latha
-JS   - Zeenath shifaya H K
+## **Team & Roles**
+ Member 1:G.Rachitta — HTML & CSS (structure and styling)
+ Member 2: Zeenath shifaya H K— JavaScript & Game Logic (core functions, timers)
+ Member 3:C.Madhu Latha — DOM / Events / Testing (event handling, accessibility)
 
+
+ GitHub Repository URL: https://github.com/rachittags140-gif/catch-and-collect-game.git
 
 **⭐ Final Note**
 
